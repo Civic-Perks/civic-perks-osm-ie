@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":54.8,"west":-5.92,"north":54.81,"east":-5.91},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1004591517",54.8035,-5.91734,"Park and Ride","amenity/parking"],["node/3539717939",54.80364,-5.91757,"","public_transport/stop_position"]]}
