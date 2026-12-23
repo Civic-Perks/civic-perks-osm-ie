@@ -1,0 +1,50 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "IE",
+  "name": "Ireland"
+ },
+ "at": "2026-12-23T17:11:02Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 16900,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 7956,
+   "bytes": 899733,
+   "south": 43.3548,
+   "north": 53.358
+  },
+  {
+   "file": "transport/stops/part-0002.json",
+   "count": 7868,
+   "bytes": 899761,
+   "south": 53.3579,
+   "north": 54.6564
+  },
+  {
+   "file": "transport/stops/part-0003.json",
+   "count": 1076,
+   "bytes": 93090,
+   "south": 54.6563,
+   "north": 55.6273
+  }
+ ],
+ "bytes": 1892584,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 1174,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 1174,
+    "bytes": 598485
+   }
+  ],
+  "bytes": 598485,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

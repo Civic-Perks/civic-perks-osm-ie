@@ -4,8 +4,9 @@ The named places and the cities of **Ireland** (IE), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 446,115 places in 34 part(s) of this repository
+- 448,028 places in 34 part(s) of this repository
 - 18,157 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 16,900 transport stops and 1,174 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -344,7 +345,7 @@ The cities and towns this repository names — **12 cities**, **328 towns** and 
 | Tinahely | town | 52.7995 | -6.4636 |
 | Tipperary | town | 52.4735 | -8.1614 |
 | Tobercurry | town | 54.0539 | -8.7306 |
-| Tralee | town | 52.2692 | -9.7057 |
+| Tralee | town | 52.2693 | -9.7065 |
 | Tramore | town | 52.1607 | -7.1494 |
 | Trim | town | 53.5556 | -6.7914 |
 | Tuam | town | 53.5148 | -8.8513 |
